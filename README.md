@@ -6,6 +6,7 @@ Endüstriyel otomasyon ve yazılım ile uğraşıyorum. Boş zamanlarımda çocu
 
 | Proje | Açıklama | Dene |
 |---|---|---|
+| ⚖️ [Otomatik Tartım Sistemi (Demo)](https://github.com/mehmedemirgezer/otomatik-tartim-sistemi-demo) | Reçeteli, 6 silolu harman tartım sistemi: Siemens S7-1500 SCL PLC programı + Exor JMobile HMI | [📄 İncele](https://github.com/mehmedemirgezer/otomatik-tartim-sistemi-demo) |
 | 🎮 [Eğitici Çocuk Oyunları](https://github.com/mehmedemirgezer/egitici-cocuk-oyunlari) | Elif-ba, siyer, dualar ve güzel ahlakı oyunla öğreten 11 tarayıcı oyunu | [▶️ Oyna](https://mehmedemirgezer.github.io/egitici-cocuk-oyunlari/) |
 | 🔗 [Günlük Zincirim](https://github.com/mehmedemirgezer/gunluk-zincirim) | İbadet ve alışkanlık takibi yapan Android + Web uygulaması | [▶️ Dene](https://mehmedemirgezer.github.io/gunluk-zincirim/) |
 
@@ -17,6 +18,8 @@ Endüstriyel otomasyon ve yazılım ile uğraşıyorum. Boş zamanlarımda çocu
 ![Android](https://img.shields.io/badge/Android-3DDC84?style=flat&logo=android&logoColor=white)
 ![Siemens TIA Portal](https://img.shields.io/badge/Siemens_TIA_Portal-009999?style=flat&logo=siemens&logoColor=white)
 ![SCADA](https://img.shields.io/badge/SCADA-PLC-555555?style=flat)
+![SCL](https://img.shields.io/badge/SCL-IEC_61131--3-0a6ebd?style=flat)
+![Exor JMobile](https://img.shields.io/badge/HMI-Exor_JMobile-ff6600?style=flat)
 
 ## 📊 GitHub İstatistikleri
 

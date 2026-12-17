@@ -6,7 +6,7 @@ Endüstriyel otomasyon ve yazılım ile uğraşıyorum. Boş zamanlarımda çocu
 
 | Proje | Açıklama | Dene |
 |---|---|---|
-| ⚖️ [Otomatik Tartım Sistemi (Demo)](https://github.com/mehmedemirgezer/otomatik-tartim-sistemi-demo) | Reçeteli, 6 silolu harman tartım sistemi: Siemens S7-1500 SCL PLC programı + Exor JMobile HMI | [📄 İncele](https://github.com/mehmedemirgezer/otomatik-tartim-sistemi-demo) |
+| ⚖️ [DozajlamaOtomasyon_Demo](https://github.com/mehmedemirgezer/DozajlamaOtomasyon_Demo) | Reçeteli, 6 silolu harman tartım sistemi: Siemens S7-1500 SCL PLC programı + Exor JMobile HMI | [📄 İncele](https://github.com/mehmedemirgezer/DozajlamaOtomasyon_Demo) |
 | 🎮 [Eğitici Çocuk Oyunları](https://github.com/mehmedemirgezer/egitici-cocuk-oyunlari) | Elif-ba, siyer, dualar ve güzel ahlakı oyunla öğreten 11 tarayıcı oyunu | [▶️ Oyna](https://mehmedemirgezer.github.io/egitici-cocuk-oyunlari/) |
 | 🔗 [Günlük Zincirim](https://github.com/mehmedemirgezer/gunluk-zincirim) | İbadet ve alışkanlık takibi yapan Android + Web uygulaması | [▶️ Dene](https://mehmedemirgezer.github.io/gunluk-zincirim/) |
 
